@@ -1,12 +1,12 @@
-# 🚇 Metro Sheba
+#  Metro Sheba
 
 Metro Sheba is a web-based metro rail ticket booking system built with **PHP, MySQL, HTML, CSS and JavaScript**. Passengers can search stations, book tickets and pay online, while authorized sellers can sell tickets over the counter and admins can manage the whole system.
 
 ---
 
-## ✨ Features
+##  Features
 
-### 👤 Passenger
+###  Passenger
 - Register, login and forgot-password
 - Choose from and to stations, journey date and time
 - Book tickets with automatic fare calculation
@@ -14,13 +14,13 @@ Metro Sheba is a web-based metro rail ticket booking system built with **PHP, My
 - View ticket summary and booking history
 - View and update profile and password, with photo upload
 
-### 🧾 Seller
+###  Seller
 - Seller dashboard
 - Sell tickets to walk-in passengers with **cash payment**
 - View sales records
 - Update profile and password
 
-### 🛠️ Admin
+###  Admin
 - Admin dashboard
 - View and manage passengers and sellers
 - Update profile and password
@@ -32,7 +32,7 @@ Metro Sheba is a web-based metro rail ticket booking system built with **PHP, My
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -43,7 +43,7 @@ Metro Sheba is a web-based metro rail ticket booking system built with **PHP, My
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 metroSheba_project/
@@ -57,7 +57,7 @@ metroSheba_project/
 
 ---
 
-## 🗄️ Database
+##  Database
 
 Database name: **`metrosheba`**
 
@@ -72,7 +72,7 @@ Main tables and views:
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - [XAMPP](https://www.apachefriends.org/) (or any PHP 7.4+ and MySQL setup)
@@ -112,7 +112,7 @@ Generate a password hash by running `hash.php` (edit the password inside first),
 
 ---
 
-## 🔐 Roles
+##  Roles
 
 | Role | After login goes to |
 |------|---------------------|
@@ -122,7 +122,7 @@ Generate a password hash by running `hash.php` (edit the password inside first),
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Real payment gateway integration
 - Email or SMS ticket confirmation
@@ -131,7 +131,7 @@ Generate a password hash by running `hash.php` (edit the password inside first),
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Nabila Hoque**
 GitHub: [@hoquenabila](https://github.com/hoquenabila)
