@@ -129,15 +129,4 @@ Generate a password hash by running `hash.php` (edit the password inside first),
 - QR code ticket verification
 - Better input validation and CSRF protection
 
----
 
-##  Author
-
-**Nabila Hoque**
-GitHub: [@hoquenabila](https://github.com/hoquenabila)
-
----
-
-## 📄 License
-
-This project is for educational purposes.
