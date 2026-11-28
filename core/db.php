@@ -4,7 +4,7 @@ function getConnection() {
     $host = "localhost";
     $user = "root";
     $pass = "";
-    $db   = "metrosheba";   // ⚠️ MUST MATCH YOUR DATABASE NAME EXACTLY
+    $db   = "metrosheba";   //  MUST MATCH YOUR DATABASE NAME EXACTLY
 
     $conn = mysqli_connect($host, $user, $pass, $db);
 
