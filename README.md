@@ -1,4 +1,4 @@
-# Metro Sheba 🚇
+# Metro Sheba 
 
 Metro Sheba is a web-based metro rail ticket booking system for the Dhaka MRT Line-6, built with PHP, MySQL, HTML, CSS and JavaScript. Passengers can book and pay for tickets online, sellers can sell tickets over the counter, and admins can monitor sales and revenue.
 
